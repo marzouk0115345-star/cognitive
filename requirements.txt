@@ -1,0 +1,7 @@
+numpy>=1.24
+matplotlib>=3.7
+gymnasium[classic-control]>=0.29
+torch>=2.1
+jupyter>=1.0
+pandas>=2.0
+imageio>=2.31
